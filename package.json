@@ -1,0 +1,21 @@
+{
+  "name": "carnivora-atlas-backend",
+  "version": "1.0.0",
+  "description": "Bem-vindo ao roadmap oficial do nosso Guia de Plantas Carnívoras! Este documento detalha o plano de desenvolvimento do projeto, dividido em sprints com objetivos claros e entregas definidas.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
