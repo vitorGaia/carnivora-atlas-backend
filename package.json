@@ -4,6 +4,8 @@
   "description": "Bem-vindo ao roadmap oficial do nosso Guia de Plantas Carnívoras! Este documento detalha o plano de desenvolvimento do projeto, dividido em sprints com objetivos claros e entregas definidas.",
   "main": "index.js",
   "scripts": {
+    "start": "ts-node src/server.ts",
+    "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
