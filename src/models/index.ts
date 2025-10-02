@@ -24,11 +24,13 @@ const sequelize = new Sequelize(config.database, config.username, config.passwor
 db.User = defineUserModel(sequelize, DataTypes);
 db.Species = defineSpeciesModel(sequelize, DataTypes);
 
-Object.values(db).forEach((model) => {
+const models = [db.User, db.Species];
+
+for (const model of models) {
   if (model && model.associate) {
     model.associate(db as Db);
   }
-});
+}
 
 db.sequelize = sequelize;
 db.Sequelize = Sequelize;

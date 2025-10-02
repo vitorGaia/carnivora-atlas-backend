@@ -11,4 +11,6 @@ authRouter.post(
   authController.register
 );
 
+authRouter.post('/login', validate(authValidation.login), authController.login);
+
 export default authRouter;
