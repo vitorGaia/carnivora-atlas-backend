@@ -10,9 +10,9 @@ Acompanhe nosso progresso e veja o que está por vir!
 > 🎯 **Objetivo:** Ter um CRUD funcional de espécies e autenticação básica.
 
 ### Backend
-- [ ] Criar projeto `Node.js` + `Express`.
-- [ ] Configurar `Sequelize` + `MySQL` (utilizando Docker).
-- [ ] Criar models e migrations:
+- [x] Criar projeto `Node.js` + `Express`.
+- [x] Configurar `Sequelize` + `MySQL` (utilizando Docker).
+- [x] Criar models e migrations:
     - [ ] `User` (id, nome, email, senha_hash).
     - [ ] `Species` (id, nome_cientifico, nome_popular, familia, origem, dificuldade, descricao, imagem_url).
 - [ ] Desenvolver rotas da API:

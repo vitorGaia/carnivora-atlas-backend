@@ -6,6 +6,7 @@
     "baseUrl": "./src",
     "outDir": "./dist",
     "rootDir": "./src",
+    "allowJs": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "strict": true,
